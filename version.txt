@@ -1,9 +1,7 @@
 aeris-flight 1
-version 8
-new The hangar: choose your plane, weapons, cargo, upgrades and paint, and earn money with every hit
-new F-15E with cannon, bombs and missiles, C-17 that opens its ramp and drops what you like
-new New 737 cockpit, new fire and explosions, real land with farms and woods around the city
-new The clouds no longer shine through the plane
+version 9
+new Buildings fall at real speed: no slow motion after a crash, no more lag while they fall
+new New sound for engines, wind and wheels, and deeper bangs with echo
 pack 21607733 36d2e8fda999e3468837444f6e3fca170d41f84f4827bb366ea33040591af717 https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/008-1.zip
 pack 19356413 82f824c890634dcc27f47725d9565f9fa3cfce5630cbb6b82d35714466ca3ba1 https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/008-10.zip
 pack 29256370 20e45278380b55a3a0cc547d24b0e2cf42e4f303a496df324f89f1d938bb072b https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/008-2.zip
@@ -14,6 +12,7 @@ pack 28231423 77f00f743b7e1a3f6382ec64f9e2eb7c009c433265b50314209ae145bb64f2ce h
 pack 20163211 6953b34ed4b38f33b1fc55facebe5dd83498f770e0cdfb8a2764be04e48211fd https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/008-7.zip
 pack 27961267 dacf71aa3f3e683da70baf38413f5e2ac3145716d7d678ff84a0f8be9137f3be https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/008-8.zip
 pack 27891238 8ffdb89ffe05c82d3976290704492caef6f655d0234854ec8ce138f3c7558c82 https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/008-9.zip
+pack 176197 dd2d008c255962c2994b6e7563677c8ff4973ee7c57df9372b7a4773b456f3f3 https://raw.githubusercontent.com/cameronmaclaurin/aeris-flight/main/packs/009-1.zip
 file ba1e60e11dc5737606fe310b09a78d1c2b2d14638c89d21be77440b11d0f721d 129 1 .gitignore
 file c478eaed59cacfac01d02d17db16582dd218cf009ecbe325c435f8d73e0009a2 128 1 1 - Set up this PC.bat
 file 1358ac041b9401cbebaff391dbc81182509032f363bc54115f340b9799de93fc 132 1 2 - Make the Xbox game.bat
@@ -350,9 +349,9 @@ file 2ea9ce417efbe82f4a453a0aed86973915eb647f27150e79201962665ed6f2b5 3569 1 Ass
 file 73a8672a50b20d8511a2bce066251c465a45a4ab52213ea0c790d3217a5e391c 15808 1 Assets/Scripts/Building.cs
 file 3bbbad53e4d5865bd74694fa7bbf4ec905f086c2aaea2cdea1237b4fcbb1d7d6 48269 1 Assets/Scripts/City.cs
 file 36f1cf3f7dea9f8bc02d646d54cc1cf4b18b3d725fc579e6ab0254dcf59c1c29 9092 1 Assets/Scripts/Clouds.cs
-file 1f0c80909e7eee314650d57335db132227055cf06e1b402d620595aee66e5812 37888 1 Assets/Scripts/Collapse.cs
+file d4249a80ace6fefef88ae9754cf73aa064b225b79b458898d1bb4c655145f119 38594 11 Assets/Scripts/Collapse.cs
 file 8e7b01f78b58fc1ad8820b46a1d000140050892b36623735011d1b83f8583aba 7263 1 Assets/Scripts/Controls.cs
-file b3b125a600258331e72b4df66f8700251ccc94f3e3944e0e8ee373a2825dab52 86391 1 Assets/Scripts/Crash.cs
+file 70b23abc2a48200d20a4ee750090154476c8656aefbc3ed33755adc0429ae6ff 86894 11 Assets/Scripts/Crash.cs
 file 2fa6aff6be4dce4df10f4c1b624c0d0a9bbcea05f5ca2bb029a90495b1af747a 2749 1 Assets/Scripts/Daylight.cs
 file f025dd9057835dc2fa5da1f88bb47f1b4cefd9fb05770a24dea5e98fcd40aa46 49286 1 Assets/Scripts/Deck.cs
 file d4437a012dd73d0738196ebb23e57f3cb8e790798ceaa810d42a0b679145d2c9 13039 1 Assets/Scripts/DeckData.cs
@@ -360,14 +359,14 @@ file d79ad717e6b1be2954e467cd380977a62230f6cc3a3b4ace245fc40cfcb051c2 5515 1 Ass
 file 72853a16a305c22845cc3ba07ede8032d9cc85718d8cfeefa57c97bfdc2baecb 12612 1 Assets/Scripts/DeckInk.cs
 file cd74bcd36fe6b856597b0891a1f2aa680665f7c7a11d21e69a22409c25b5afbe 37481 1 Assets/Scripts/Effects.cs
 file 1289414dae71c3a93e9cc2102d7bae5d2a0a811543ac48d9371a405776ecc10b 15442 1 Assets/Scripts/Flight.cs
-file 65a4744c92d83b63dca0342d492b2bde3d659260f20a864688b20de9d43def68 26910 1 Assets/Scripts/Game.cs
+file 041518e584d1ce5e4334cc717bbf257d6ba422ff9c7bc1b1bdbe495d3c544779 26995 11 Assets/Scripts/Game.cs
 file 7333c64246849e13d4561fa5369511fe1cc5d8541af11224475a9b68b16eede6 37270 1 Assets/Scripts/Hangar.cs
 file 34ad6d5e40ba9b0c6386c99c29026468207910a7a91f6c3361968d079186ebba 5719 1 Assets/Scripts/Hold.cs
 file 5e11a649b860f3d489d4307a4cf4df385687bcb1eb8a532defd3e1f51d5b34cb 27312 1 Assets/Scripts/Hud.cs
 file 0c766bcd20a8cfe3adfdb55b991f93b914178a72eb3c3449d0df1276d24af943 7962 1 Assets/Scripts/Ink.cs
 file ab7994a6bc05a63b1fd2e17edff2cc1dfe00e61dc4fb72c229016ec0b3b28972 5167 1 Assets/Scripts/Lamps.cs
 file bc8f6b0e31d09582a57ce9675b8031bb16d6669c4c546479c9f7750b58e3f6bf 19054 1 Assets/Scripts/Land.cs
-file 3e75d058a74986c2245fde3599fe6a84c183bb278e77ae59fa0b5cba1ffcc511 9116 1 Assets/Scripts/LandBreak.cs
+file 3a574a0e5c8104ff01445073f604dbf9f859b79016fd32f98080d865a6af3471 9114 11 Assets/Scripts/LandBreak.cs
 file 8971cf9a36ccef8e4501efb574284c1b41ecb6b0fbb18d5dcb797e26ce0805a5 34105 1 Assets/Scripts/LandFarms.cs
 file 3ca53031eac1363c9b5d67ea8d4a15bff1a36b290e8e8b743b9b93d64951b28d 3847 1 Assets/Scripts/LandGrass.cs
 file cd67856126948cdf2da6d9545083edd1ec576fa6ca59467de15d96a83bffe6fc 8010 1 Assets/Scripts/LandHits.cs
@@ -378,7 +377,7 @@ file e73f51d3837796178d0171082c2b9af304466ed6926aca4c62b34dab6a60b5e9 21109 1 As
 file d620ca5698a9030fb4fd107d75871245c28ee80bff478227b2b208f6e49f1d15 6884 1 Assets/Scripts/Maker.cs
 file e4542fa02a81e4e2a5196fcf6f606a0112c83d04b917ab13212e270d786c59a5 5193 1 Assets/Scripts/Memory.cs
 file 271889f73c73b280ff41eec4f58f366409157fc1ec86cb3aabb1d878c4620009 6343 1 Assets/Scripts/Movie.cs
-file 460931e538fc79fe08c11ad7a1f85c5ddd9f91ca00966a3683faf16c2484d4df 10499 1 Assets/Scripts/Options.cs
+file 401ae0315030da0f6af82c3fae44898a336b8713443ccb2f84b4fec5b261aef1 10852 11 Assets/Scripts/Options.cs
 file ee13e3e8cc740d1347e3dd3974042665cded7f7af11ae61b9b2d038260b754fb 4477 1 Assets/Scripts/Paint.cs
 file 201ee043fc3fa8c3587aaf6ba1c2f79714f48ab57f1d2829f249a4571a310cd9 8496 1 Assets/Scripts/PictureTest.cs
 file b94c2923a77d2ded4a21ef36e37cdc043d48468f963d415ba87b3f00cdafad5c 39254 1 Assets/Scripts/Pit.cs
@@ -390,17 +389,20 @@ file 935525b1ad784852c24656060cdb3fb321247ac39c298dda417584c21ace0b80 24473 1 As
 file cc50336ef5a16908ab0f31dbc99938189bbf5a56e4a7f328ba04edb08d3106fe 7367 1 Assets/Scripts/Shapes.cs
 file de0903dc156d0fa31a6d197be5c09968afe1ba90c892bf93fee14582774b64c5 6561 1 Assets/Scripts/SmallMap.cs
 file a76137b969c718b73d3671a8cd8a9baee227c08fb1320552c5c2f41c69727576 356 1 Assets/Scripts/Solver/Aeris.Solver.asmdef
-file 3d4bff2c3ae55b4ffda253502869164258e3ffecdb479a3b16716e78c0d8c1d4 39537 1 Assets/Scripts/Solver/Rubble.cs
-file 66fb347a975341ab7543bd8938994c0fb7c422520465a28d987596f89b6b5f0d 8473 1 Assets/Scripts/Solver/Sheets.cs
-file 9fd37d6234b23d5781f368900ccb35689fbf5267d4ddc512148f84bae7b567d0 1391 1 Assets/Scripts/Solver/Team.cs
-file 923d71dd2165e969b2feaebea919a1dce31c82d543a48e7911038f0491adb49d 18736 1 Assets/Scripts/Sounds.cs
+file 2a33deb2260ac88f4ceb37ed9da1df24817e4654d0ee5648a1f282b368aacf83 42562 11 Assets/Scripts/Solver/Mixer.cs
+file f77215a089b250099aaddc1b5cf65a8d2e3ded14babbe6e349e22baae7d8c58a 23303 11 Assets/Scripts/Solver/Noises.cs
+file 5dc430ddc2165ffc80337e648c4d6d90a94fecd1d863f6a8e8f748167323c01c 53287 11 Assets/Scripts/Solver/Rubble.cs
+file b0c1cceecba4b029da9c4069003473e9a3f6558b59d1ef1726aa3b1a776d3b33 8717 11 Assets/Scripts/Solver/Sheets.cs
+file d7f7b4939da9bb8a37a330ae3760e6b82cfe2bc56b7cd6987537900a23c7bc26 2396 11 Assets/Scripts/Solver/Team.cs
+file 6ac6133b94ae6a36aa8e400f7fd773237e0efa2cd509e9b1cbe35db8c136ca43 15729 11 Assets/Scripts/Sounds.cs
+file 70581a36fb42dce749d6350a37915539ea8fc10d6d70d2180e1dbde37e941b1e 1847 11 Assets/Scripts/Speaker.cs
 file 154f13b272614e45009736fcc52996a948c3fb7e8744a99b5e0682721d2a6fa7 10730 1 Assets/Scripts/Stores.cs
-file 2367e49c1ea5b48a8141b0bb4507a7009085022bdc2aeaddba104618c54e264a 23197 1 Assets/Scripts/Strike.cs
-file c7edc78ad09edee212fadd5e66e3ff387e724f8e9071774988eef29f469da2b1 24641 1 Assets/Scripts/Tape.cs
+file 0fa489699d8d0007e59ffcbcdd3d3a152089829a3ff12b53f991134beb5cc7e1 23415 11 Assets/Scripts/Strike.cs
+file 7fd93b884de35319e6c9bfd95308fa1a5ac4273704e1efc858958f6a23a47f4f 24871 11 Assets/Scripts/Tape.cs
 file 5f6a2bd1ebe4717d327eada9f0f510e226ce02524bdc5f3b4769564e2eadae63 31601 1 Assets/Scripts/Traffic.cs
 file 4bff33389a29df001106e36df86500dd613ce38c1df281d3d2b87f781d653f3e 5722 1 Assets/Scripts/Trails.cs
 file 43b3231f8a07eb2ecfa6ec75060e9be3f21bb92a86f103ae5c8e15a7324b3418 9672 1 Assets/Scripts/Views.cs
-file 25ef6e71d91081de8099b4e11a6b57e4e88d322ef1d08586e9fece7566c832fd 32895 1 Assets/Scripts/Weapons.cs
+file 0d5c3e4018e9a5b7baa19f562705e3b40f63a26b20f68233d0147aa241d2f08b 33193 11 Assets/Scripts/Weapons.cs
 file 1387c22af9adfbda0e0b545ff1aae0eb7909212dd576d84b0f79d8a39860559f 18289 1 Assets/Scripts/World.cs
 file 1209fb705b23fb2068fb7409bbe4a629adbec7410175e6046f6187951cf066e5 18024 1 Assets/Scripts/Wreck.cs
 file 189251ed8009fedeb3fb958ce188a345b42cf7b25ff5378ee376332bdf7bcefb 15723 1 Assets/Shaders/Aeris.hlsl
@@ -455,7 +457,7 @@ file 8c52d9166d0597e9c95c25b008086dd453a71dea471dd120568b9bc4f674d6ed 246218 1 A
 file ae0355a4491a93cfaa341af8c7bd5089819c235b00f01aced7de1d1ffaab0b0a 881901 8 Assets/World/sky-sunset.jpg
 file 06568aa28e94ffafeceb235ea139c21ebfefa46b42552b0409abb6f3cde3cc02 1879947 8 Assets/World/sky.jpg
 file 43c01d8c945bb0b1521cd059400f60a5240d36f973ea824b578ae160247e6e77 79730 1 Assets/World/terminal.jpg
-file eaa37a78ed4bc7026b650d18637080678c06f8679e7f73249082603c82c90c6b 29041 1 CLAUDE.md
+file c5eff434c5c92064eb39fa676269405f90fd1228a6329e520d3afef72331a15c 30089 11 CLAUDE.md
 file 8adf02fbd342052d5685c6afaf25d7890a17bb146e671c25742452ef724927da 3610064 8 Models/a380-high.glb
 file 60925bc2f598196bf68af99c66e5be455d0d17c6f93a4af136b565b12bb141b5 1526520 8 Models/a380-low.glb
 file 0ab87bf912771ce72081b2b374b46e357c78eabac0511f2f8657e6531cdae4b1 2131116 8 Models/a380-medium.glb
@@ -483,7 +485,7 @@ file 527c084a6f5e20d1c23dc90c9ae3182a97996b1f8f832fc07f2d69b41d35ac5d 34367708 2
 file dd621e8ddc9a41ca932dbee9ec231f64445b13695c0525ff7f363495cc19ee9f 633 1 Packages/manifest.json
 file 7aa62a7febc267daf2f3fe9435dc5a08b24d092c7f2b10edcbbfd4a8097267b0 383 1 Play on this PC.bat
 file 6fc4d81c7f3eea6db6ea4784fa0d24c310c6ca83a18ed31e7f879399209391a9 85 1 ProjectSettings/ProjectVersion.txt
-file 2f8288cdf1f057937f0f93eb149822209b414132726d5f16c83b5751dfc1a8d5 6486 1 START HERE.txt
+file 1a33ddfd9b0a2ed6b06a7561e3ca8625049e796e40dc8b17aac9591d325217f5 6580 11 START HERE.txt
 file 8d41ce208d640bf18b0c20e23c73d688bc69da4d66316442b1d0da4eab0f054e 87321 1 Tools/App/AerisFlight.cs
 file 044e8a33d4163730a28fb26b3159e3307c651483a5ff651bc3f7d0b1addcc9f0 206116 1 Tools/App/aeris.ico
 file f245ed16687f44e5ba8600fe35424acd04819f17aa496d6509176100b42b831e 1375 1 Tools/App/app.manifest
@@ -491,8 +493,8 @@ file 7f120be4dd6c8d54c95ce89d68b374eae1784b62c991f3139f3ef9cf7edf203c 4249 1 Too
 file 1e4f08fa30f4e3013b7bffb530ec339c540ad4bb87c7036e846d8c557c999833 532256 2 Tools/App/picture.jpg
 file 113be28c09d17a2556ede2487ca434c2e39ba35f91c8a7a6049f83cbf39e677b 30837 1 Tools/App/title.png
 file b735c912ed1357b46fa76277c34143f4e87e72cbdf6f2adf636fdb5620d40da4 6396 1 Tools/build.ps1
-file 1d8baa45c1ca4d01526de2d529beebdba7564985e0907da75afb8e761c8cd9c8 9943 1 Tools/common.ps1
-file 136241fa5887293232bc54bb9a96e7be4368fb09d131917960e3769539ca3252 65061 1 Tools/files.txt
+file e262b3f7e8206f836da9525869379c5654fbcc02ce5e2db8f19379bd42487210 9943 11 Tools/common.ps1
+file 6f8e45f448c7214f9ddba6461050cd930ce4eaa0fddc6014ea246dbb3bc7370d 65211 11 Tools/files.txt
 file cb391bc0c464233929647ffcb2347076503c30ed1afb5028653a053cfa556ab5 6956 1 Tools/install.ps1
 file f6e529d7bc492b2c55f6813cf508f8d7bc95db8eff29304be361f211e965c6f5 1384 1 Tools/make.ps1
 file c023c3d74405e49fb20cf02cd8af890a5150aa6f8b9241475156632cc6581a7f 1744 1 Tools/play.ps1
